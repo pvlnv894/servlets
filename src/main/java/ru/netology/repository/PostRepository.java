@@ -1,11 +1,12 @@
 package ru.netology.repository;
 
+import org.springframework.stereotype.Repository;
 import ru.netology.exception.NotFoundException;
 import ru.netology.model.Post;
 
 import java.util.*;
 
-// Stub
+@Repository
 public class PostRepository {
 
     List<Post> posts = new ArrayList<>();
