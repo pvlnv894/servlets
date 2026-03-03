@@ -6,7 +6,6 @@ import ru.netology.model.Post;
 
 import java.util.*;
 
-@Repository
 public class PostRepository {
 
     List<Post> posts = new ArrayList<>();
